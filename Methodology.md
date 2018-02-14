@@ -1,4 +1,7 @@
 ## General Policies
+### Definition of Done
+An issue is considered done when it's merged to the branch master.
+
 ### How to create an issue
 * Keep the scope of the issue as small as possible. 
 * In case you need to create an issue with a big scope, add the label "epic" and create subtasks by using a checklist.
