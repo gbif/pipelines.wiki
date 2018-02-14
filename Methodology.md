@@ -10,3 +10,4 @@ An issue is considered done when it's merged to the branch master.
 * Do not assign the PR to a project.
 * Reference the issue in a comment in order to see the PR from the issue (only in the title is not enough).
 * If the PR closes an issue, add a closing keyword to close the issue automatically when the PR is merged (https://help.github.com/articles/closing-issues-using-keywords/). 
+* Make sure that the issue or issues related are closed when the PR is merged and delete the branch if it's possible.
