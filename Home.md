@@ -1,4 +1,5 @@
-Pipelines wiki:
+This is the wiki of the Pipelines project.
+
 - Infrastructure
 - Architecture
 - Interpretations
