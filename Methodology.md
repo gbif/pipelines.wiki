@@ -8,7 +8,7 @@ An issue is considered done when it's merged to the branch master.
 
 ### How to work on an issue
 1. Make sure the issue is assigned to you.
-2. Create a branch with the format: #number_of_issue-Description. Example: #23-EventDateInterpreter.
+2. Create a branch from master with the format: #number_of_issue-Description. Example: #23-EventDateInterpreter.
 3. When you are done create a PR (See section below).
 
 ### How to create a Pull Request (PR)
