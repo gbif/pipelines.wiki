@@ -1,0 +1,1 @@
+This page summarizes the initial evaluation of the Elasticsearch-Hive integration
